@@ -1,0 +1,178 @@
+/* ================================
+   Global Variables & Reset
+================================ */
+:root {
+  --bg: linear-gradient(135deg, #e0f7fa, #e8eaf6);
+  --text-dark: #1a1a1a;
+  --text-muted: #555;
+  --card-bg: #ffffffd9;
+  --accent: #ff6f61;
+  --border: #d6d6d6;
+
+  --card-grad-1: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+  --card-grad-2: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);
+  --card-grad-3: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  --card-grad-4: linear-gradient(135deg, #5ee7df 0%, #b490ca 100%);
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================================
+   Base Layout
+================================ */
+body {
+  background: var(--bg);
+  font-family: "Segoe UI", sans-serif;
+  color: var(--text-dark);
+  padding: 30px;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+}
+/* ================================
+   Header Section
+================================ */
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: 2.6rem;
+  margin-bottom: 6px;
+
+  /* gradient background */
+  background: linear-gradient(90deg, #ff6f61, #ffca28);
+  background-clip: text;                /* standard */
+  -webkit-background-clip: text;        /* Safari / WebKit */
+
+  /* make the text show the background */
+  color: transparent;
+  -webkit-text-fill-color: transparent; /* required for Safari */
+}
+
+
+.tagline {
+  font-size: 1.1rem;
+  color: #4e4e4e;
+}
+
+/* ================================
+   Introduction Section
+================================ */
+.intro {
+  background: #ffffffa1;
+  padding: 20px;
+  border-radius: 14px;
+  backdrop-filter: blur(5px);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+  margin-bottom: 28px;
+  font-size: 1.05rem;
+  border-left: 5px solid #ff6f61;
+}
+
+/* ================================
+   Movies Section
+================================ */
+.movies h2 {
+  font-size: 1.7rem;
+  margin-bottom: 14px;
+  color: #ff6f61;
+}
+
+/* Grid for movie cards */
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+/* Movie card design */
+.movie-card {
+  padding: 18px;
+  border-radius: 14px;
+  color: #fff;
+  background-size: cover;
+  border: 2px solid #ffffff60;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  transition: 0.25s ease;
+}
+
+/* Assign vibrant gradient backgrounds */
+.movie-card:nth-child(1) { background: var(--card-grad-1); }
+.movie-card:nth-child(2) { background: var(--card-grad-2); }
+.movie-card:nth-child(3) { background: var(--card-grad-3); }
+.movie-card:nth-child(4) { background: var(--card-grad-4); }
+
+.movie-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Movie title */
+.movie-title {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+/* Genre text */
+.movie-genre {
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-bottom: 12px;
+  opacity: 0.9;
+}
+
+/* ================================
+   Preferences Section
+================================ */
+.preferences {
+  background: #ffffffd9;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+  margin-top: 30px;
+  border-left: 5px solid #ffca28;
+}
+
+.preferences h2 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+
+  /* gradient text */
+  background: linear-gradient(90deg, #ffca28, #ffa726);
+
+  /* required for stable support */
+  background-clip: text;
+  -webkit-background-clip: text;        /* Safari & old Chromium */
+  color: transparent;
+  -webkit-text-fill-color: transparent; /* Required for Safari */
+}
+
+
+.preferences ul {
+  padding-left: 16px;
+}
+
+.preferences li {
+  margin-bottom: 8px;
+  font-size: 1rem;
+}
+
+/* ================================
+   Footer
+================================ */
+.footer {
+  text-align: center;
+  margin-top: 35px;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
